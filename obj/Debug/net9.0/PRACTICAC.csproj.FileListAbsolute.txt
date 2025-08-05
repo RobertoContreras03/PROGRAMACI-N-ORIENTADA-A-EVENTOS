@@ -1,0 +1,14 @@
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\bin\Debug\net9.0\PRACTICAC.exe
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\bin\Debug\net9.0\PRACTICAC.deps.json
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\bin\Debug\net9.0\PRACTICAC.runtimeconfig.json
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\bin\Debug\net9.0\PRACTICAC.dll
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\bin\Debug\net9.0\PRACTICAC.pdb
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.AssemblyInfoInputs.cache
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.AssemblyInfo.cs
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.csproj.CoreCompileInputs.cache
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.dll
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\refint\PRACTICAC.dll
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.pdb
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\PRACTICAC.genruntimeconfig.cache
+C:\Users\Roberto Contreras\Desktop\PRACTICAC\obj\Debug\net9.0\ref\PRACTICAC.dll
